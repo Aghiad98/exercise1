@@ -1,0 +1,48 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+body{
+    background-color: #504b4b;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+    font-family: serif;
+}
+
+.card{
+    background-color: #062ebe;
+    width: 220px;
+    padding: 20px;
+    color: white;
+}
+
+.card h1{
+    font-size: 40px;
+}
+
+.card p{
+    line-height: 1.8;
+    font-size: 22px;
+}
+
+.buttons{
+    margin-top: 20px;
+}
+
+.ok{
+    background-color: white;
+    border: none;
+    padding: 10px 15px;
+    cursor: pointer;
+}
+
+.cancel{
+    background-color: black;
+    color: white;
+    border: none;
+    padding: 10px 15px;
+    cursor: pointer;
+}

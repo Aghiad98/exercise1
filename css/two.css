@@ -1,0 +1,46 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+body{
+    background-color: #d9d9d9;
+   
+    font-family: Arial;
+  height: 100vh;
+}
+
+.card{
+    background-color: #f5f5f5;
+    width: 500px;
+    padding: 20px;
+  
+
+}
+
+.small-title{
+    color: rgb(213, 103, 103);
+    font-size: 18px;
+}
+.break{
+    width: 150px;
+    height: 4px;
+    background-color: chocolate;
+    justify-items: center;
+}
+h1{
+    font-size: 28px;
+}
+
+.text{
+    color: #807b90;
+    line-height: 1.6;
+}
+
+button{
+    background-color: #50423a;
+    color: white;
+    border: none;
+    padding: 10px 20px;
+    cursor: pointer;
+}
